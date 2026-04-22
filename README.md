@@ -39,7 +39,7 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) for detai
 
 ## Contact
 
-For questions or support, contact me at mdsabbirhosen926@gmail.com.
+For questions or support, contact me at husainumar37@gmail.com
 
 Enjoy exploring the Job Portal Project!
 
