@@ -29,11 +29,6 @@ To get started with the Job Portal Project:
 5. Access the application through your web browser.
 
 
-
-## License
-
-This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
-
 ## Contact
 
 For questions or support, contact me at husainumar37@gmail.com
